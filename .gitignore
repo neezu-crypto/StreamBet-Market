@@ -10,3 +10,5 @@ AGENTS.md
 # RTDB 규칙 파일은 로컬 전용(2026-12-20)
 database.rules.json
 *.database.rules.json
+# 기획·설계 문서는 로컬 전용(2026-12-20)
+/스트리머_배팅시장_기획서.html
